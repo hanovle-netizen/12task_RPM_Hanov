@@ -1,0 +1,26 @@
+<Application x:Class="PhoneBook.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:PhoneBook.ViewModels"
+             xmlns:v="clr-namespace:PhoneBook.Views">
+    <!-- StartupUri удалён — окно создаётся вручную в OnStartup через DI-контейнер -->
+    <Application.Resources>
+        <!-- DataTemplate связывает тип ViewModel с соответствующим View.
+             WPF автоматически выбирает нужный UserControl при изменении CurrentViewModel. -->
+
+        <!-- Список контактов -->
+        <DataTemplate DataType="{x:Type vm:ContactsListViewModel}">
+            <v:ContactsListView />
+        </DataTemplate>
+
+        <!-- Редактирование контакта -->
+        <DataTemplate DataType="{x:Type vm:ContactEditViewModel}">
+            <v:ContactEditView />
+        </DataTemplate>
+
+        <!-- О программе -->
+        <DataTemplate DataType="{x:Type vm:AboutViewModel}">
+            <v:AboutView />
+        </DataTemplate>
+    </Application.Resources>
+</Application>

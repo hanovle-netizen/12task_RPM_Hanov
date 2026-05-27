@@ -1,0 +1,19 @@
+<UserControl x:Class="PhoneBook.Views.AboutView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <StackPanel Margin="20" VerticalAlignment="Center" HorizontalAlignment="Center">
+        <TextBlock Text="{Binding AppName}"
+                   FontSize="24" FontWeight="Bold"
+                   HorizontalAlignment="Center" Margin="0,0,0,10"/>
+        <TextBlock Text="{Binding Version}"
+                   FontSize="14" Foreground="Gray"
+                   HorizontalAlignment="Center" Margin="0,0,0,20"/>
+        <TextBlock Text="Учебное MVVM-приложение"
+                   FontSize="12" Foreground="DarkGray"
+                   HorizontalAlignment="Center"/>
+        <TextBlock Text="Лабораторная работа №11"
+                   FontSize="12" Foreground="DarkGray"
+                   HorizontalAlignment="Center"/>
+    </StackPanel>
+</UserControl>

@@ -1,0 +1,21 @@
+<Window x:Class="PhoneBook.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Телефонная книга" Height="450" Width="800"
+        ResizeMode="CanResize">
+
+    <DockPanel>
+        <!-- Навигационная панель: меню для переключения экранов -->
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Background="LightGray">
+            <Button Content="Контакты"
+                    Command="{Binding ShowContactsCommand}"
+                    Margin="5" Padding="10,4"/>
+            <Button Content="О программе"
+                    Command="{Binding ShowAboutCommand}"
+                    Margin="5" Padding="10,4"/>
+        </StackPanel>
+
+        <!-- ContentControl отображает текущий VM; WPF выбирает View через DataTemplate автоматически -->
+        <ContentControl Content="{Binding NavigationService.CurrentViewModel}" />
+    </DockPanel>
+</Window>
